@@ -6,7 +6,7 @@ plugins {
 
 keiyoushi {
     name = "Art Lapsa"
-    versionCode = 9
+    versionCode = 50
     contentWarning = ContentWarning.MIXED
     theme = "keyoapp"
 
